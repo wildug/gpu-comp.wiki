@@ -7,6 +7,6 @@ $$H(p) = -\sum_i p_i \log p_i = -\sum_i \frac{c_i}{S} \log \frac{c_i}{S} = -\sum
 
 Quantizing the probabilites to $q_i$ with a precision of $\mathcal{P}$ means for the quantized counts pmf $c'_i=q_i 2^\mathcal{P}$, that $\sum_i c'_i = 2^\mathcal{P}$. Therefore the cross-entropy is:
 
-$$H(p,q) = -\sum p_i \log q_i = -\sum_i \frac{c_i}{S} \log \frac{c'_i}{2^\mathcal{P}} =  \sum_i \frac{c_i}{S} \log \frac{2^\mathcal{P}}{c'_i} =  \sum_i \frac{c_i}{S}( P- \log{c'_i}) = P - \frac{1}{S}\left(\sum_i c_i \log c'_i\right)$$
+$$H(p,q) = -\sum p_i \log q_i = -\sum_i \frac{c_i}{S} \log \frac{c'_i}{2^\mathcal{P}} =  \sum_i \frac{c_i}{S} \log \frac{2^\mathcal{P}}{c'_i} =  \sum_i \frac{c_i}{S}( \mathcal{P}- \log{c'_i}) =  \mathcal{P} - \frac{1}{S}\left(\sum_i c_i \log c'_i\right)$$
 
 
